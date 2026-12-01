@@ -1,0 +1,80 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "keyword",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "搜索关键词",
+      "descriptionEn": "Search keyword",
+      "example": "TikTok",
+      "schema": {
+        "type": "string",
+        "description": "搜索关键词/Search keyword",
+        "title": "Keyword"
+      }
+    },
+    {
+      "name": "count",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "每页数量",
+      "descriptionEn": "Number per page",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "description": "每页数量/Number per page",
+        "default": 20,
+        "title": "Count"
+      }
+    },
+    {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "翻页游标",
+      "descriptionEn": "Page cursor",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "description": "翻页游标/Page cursor",
+        "default": 0,
+        "title": "Offset"
+      }
+    },
+    {
+      "name": "search_id",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "搜索id，翻页时需要提供",
+      "descriptionEn": "Search id, need to provide when paging",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "搜索id，翻页时需要提供/Search id, need to provide when paging",
+        "default": "",
+        "title": "Search Id"
+      }
+    },
+    {
+      "name": "cookie",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "用户cookie(按需提供)",
+      "descriptionEn": "User cookie(if needed)",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "用户cookie(按需提供)/User cookie(if needed)",
+        "title": "Cookie"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
